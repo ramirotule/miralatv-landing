@@ -1,0 +1,41 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Poppins", "Segoe UI", sans-serif;
+  --color-ink: #0c0c10;
+  --color-card: #232329;
+  --color-lime: #a3ef36;
+  --color-muted: #c8c8d0;
+  --breakpoint-desk: 52.5rem;
+  --breakpoint-wide: 68.75rem;
+  --animate-ticker: ticker 28s linear infinite;
+
+  @keyframes ticker {
+    from {
+      transform: translateX(0);
+    }
+    to {
+      transform: translateX(-50%);
+    }
+  }
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background: var(--color-ink);
+    color: #fff;
+    font-size: 17px;
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+}
